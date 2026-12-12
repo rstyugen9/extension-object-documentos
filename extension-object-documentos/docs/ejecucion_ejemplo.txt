@@ -1,0 +1,22 @@
+=== Capacidades de cada tipo de documento ===
+Documento: Informe mensual (Informe)
+   [Exportable] Exportado a PDF: [Informe mensual] Ventas en aumento
+   [Imprimible] Imprimiendo "Informe mensual" (17 caracteres)
+
+Documento: Ideas del proyecto (Nota)
+   [Exportable] Exportado a PDF: [Ideas del proyecto] Probar el patrón Extension Object
+   [Imprimible] No disponible: este documento no se puede imprimir.
+
+Documento: Contrato de servicio (Contrato)
+   [Exportable] No disponible: este documento no se puede exportar.
+   [Imprimible] Imprimiendo "Contrato de servicio" (19 caracteres)
+
+Documento: Borrador sin título (Borrador)
+   [Exportable] No disponible: este documento no se puede exportar.
+   [Imprimible] No disponible: este documento no se puede imprimir.
+
+=== Agregar una extensión en tiempo de ejecución a la nota ===
+Documento: Ideas del proyecto (Nota)
+   [Exportable] Exportado a PDF: [Ideas del proyecto] Probar el patrón Extension Object
+   [Imprimible] Imprimiendo "Ideas del proyecto" (33 caracteres)
+
